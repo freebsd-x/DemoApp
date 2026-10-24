@@ -1,0 +1,11 @@
+{
+  "name": "DemoApp",
+  "version": "1.0.0",
+  "identifier": "com.freebsdx.demoapp",
+  "executable": "bin/demoapp",
+  "icon": "Resources/icon.svg",
+  "permissions": [
+    "com.freebsdx.permission.UI"
+  ],
+  "mime_types": []
+}
