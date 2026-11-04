@@ -38,7 +38,8 @@ int main() {
 
     FontManager::cleanup();
 
-    auto text_input = std::make_shared<TextInputWidget>("Type or Paste here...");
+    auto text_input = std::make_shared<TextInputWidget>("");
+    text_input->setPlaceholder("Type or Paste here...");
     auto root = std::make_shared<FlexColumn>(std::vector<std::shared_ptr<Widget>>{
         text_input
     });
